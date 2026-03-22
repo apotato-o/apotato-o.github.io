@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>魏梦语 | 个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f7fc;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding: 30px 40px;
+        }
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        button {
+            background: #0077b6;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #023e8a;
+        }
+        h1 {
+            color: #023e8a;
+            margin-bottom: 10px;
+        }
+        h2 {
+            border-left: 5px solid #0077b6;
+            padding-left: 15px;
+            margin: 25px 0 15px 0;
+            color: #023e8a;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            background: #e9f5ff;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        .info-item {
+            font-size: 16px;
+        }
+        .info-item strong {
+            color: #0077b6;
+        }
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 10px;
+        }
+        .skill-tag {
+            background: #e0f0ff;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .education-item {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .date {
+            font-size: 14px;
+            color: #666;
+            margin-top: 30px;
+            text-align: right;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        a {
+            color: #0077b6;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switch">
+        <button id="langBtn">English</button>
+    </div>
+
+    <!-- 中文内容 -->
+    <div id="zhContent">
+        <h1>魏梦语</h1>
+        <div class="info-grid">
+            <div class="info-item"><strong>🏫 学校/专业</strong><br>华东政法大学 经济学（本科在读）</div>
+            <div class="info-item"><strong>🔬 研究兴趣</strong><br>经济学</div>
+            <div class="info-item"><strong>💼 职业方向</strong><br>经济领域</div>
+            <div class="info-item"><strong>📧 邮箱</strong><br>3365140542@qq.com</div>
+        </div>
+
+        <h2>个人简介</h2>
+        <p>大家好，我是魏梦语，一名热爱经济学的在校本科生。我对经济现象背后的逻辑充满好奇，希望通过系统学习与不断实践，提升自己的分析与写作能力，为未来从事经济相关工作打下坚实基础。</p >
+
+        <h2>技能</h2>
+        <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">学术写作</span>
+            <span class="skill-tag">数据分析基础</span>
+        </div>
+
+        <h2>教育经历</h2>
+        <div class="education-item">
+            <strong>华东政法大学 经济学在读</strong> | 2024年9月 – 至今<br>
+            主修课程：经济学原理、中级微观经济学、Python编程、经济法
+        </div>
+
+        <div class="date">最后更新日期：2026年3月22日</div>
+    </div>
+
+    <!-- 英文内容 -->
+    <div id="enContent" style="display:none;">
+        <h1>Mengyu Wei</h1>
+        <div class="info-grid">
+            <div class="info-item"><strong>🏫 University / Major</strong><br>East China University of Political Science and Law, Economics (Undergraduate)</div>
+            <div class="info-item"><strong>🔬 Research Interest</strong><br>Economics</div>
+            <div class="info-item"><strong>💼 Career Direction</strong><br>Economics & Finance</div>
+            <div class="info-item"><strong>📧 Email</strong><br>3365140542@qq.com</div>
+        </div>
+
+        <h2>Bio</h2>
+        <p>Hello, I am Mengyu Wei, an undergraduate student passionate about economics. I am eager to explore the logic behind economic phenomena and aim to strengthen my analytical and writing skills through continuous learning, preparing for a future career in the economic field.</p >
+
+        <h2>Skills</h2>
+        <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Academic Writing</span>
+            <span class="skill-tag">Basic Data Analysis</span>
+        </div>
+
+        <h2>Education</h2>
+        <div class="education-item">
+            <strong>East China University of Political Science and Law, B.A. in Economics (expected 2028)</strong> | Sep 2024 – Present<br>
+            Relevant Courses: Principles of Economics, Intermediate Microeconomics, Python Programming, Economic Law
+        </div>
+
+        <div class="date">Last Updated: March 22, 2026</div>
+    </div>
+</div>
+
+<script>
+    const zhDiv = document.getElementById('zhContent');
+    const enDiv = document.getElementById('enContent');
+    const langBtn = document.getElementById('langBtn');
+    let currentLang = 'zh';
+
+    function switchLanguage(lang) {
+        if (lang === 'zh') {
+            zhDiv.style.display = 'block';
+            enDiv.style.display = 'none';
+            langBtn.textContent = 'English';
+            currentLang = 'zh';
+        } else {
+            zhDiv.style.display = 'none';
+            enDiv.style.display = 'block';
+            langBtn.textContent = '中文';
+            currentLang = 'en';
+        }
+    }
+
+    langBtn.addEventListener('click', () => {
+        if (currentLang === 'zh') {
+            switchLanguage('en');
+        } else {
+            switchLanguage('zh');
+        }
+    });
+
+    switchLanguage('zh');
+</script>
+</body>
+</html>
